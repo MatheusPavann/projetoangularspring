@@ -4,7 +4,7 @@ import { AbstractControl, FormGroup, ValidationErrors } from '@angular/forms';
 /** Extrai a mensagem de erro devolvida pela API (GlobalExceptionHandler). */
 export function mensagemErro(err: HttpErrorResponse): string {
   if (err.status === 0) {
-    return 'Não foi possível conectar à API. Verifique se o backend está rodando em localhost:8080.';
+    return 'Não foi possível conectar à API. Verifique se o backend está rodando (no Render, a primeira requisição pode levar até 1 minuto).';
   }
   const corpo = err.error;
   if (corpo?.campos) {
